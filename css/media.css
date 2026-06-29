@@ -1,0 +1,12 @@
+@media screen and (max-width:991px) {
+    .dropdown-menu {
+   min-width: 100%;
+    width: 100%;
+    left: 0;
+    transform: none;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+
+}
